@@ -1321,7 +1321,7 @@
                     </program>
                     <image source="./images/eulersolution6.png" width="50%"/>
                     <p>
-                        Adjusting the code for <m>h=0.05</m> (i.e., <m>num_steps = 10</m>) will yield a more accurate approximation of <m>y(0.5)</m>.
+                        Adjusting the code for <m>h=0.05</m> (i.e., <c>num_steps = 10</c>) will yield a more accurate approximation of <m>y(0.5)</m>.
                     </p>
                 </solution>
             </exercise>
