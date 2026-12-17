@@ -1257,7 +1257,7 @@
             <introduction>
                 <p>
                     In <xref ref="exercises-num-method-3"/>, use MATLAB to obtain a 
-                    four-decimal approximation to the of the indicated value of the 
+                    four-decimal approximation of the indicated value of the 
                     solution to the given initial value problem, first using Euler's 
                     method and then using the fourth-order Runge-Kutta method, in each case 
                     first with <m>h=0.1</m> and then with <m>h=0.05</m>.
@@ -1321,7 +1321,7 @@
                     </program>
                     <image source="./images/eulersolution6.png" width="50%"/>
                     <p>
-                        Adjusting the code for <m>h=0.05</m> (i.e., <c>num_steps = 10</c>) will yield a more accurate approximation of <m>y(0.5)</m>.
+                        Adjusting the code for <m>h=0.05</m> (e.g., <c>num_steps = 10</c>) will yield a more accurate approximation of <m>y(0.5)</m>.
                     </p>
                 </solution>
             </exercise>
