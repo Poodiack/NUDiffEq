@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-more-modeling" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>More Modeling with Linear and Separable Equations</title>
+    <objectives>
+       <ul>
+        <li><p>To understand and be able to apply the three principle steps in modeling any phenomenon with differential equations.
+            <ul>
+            
+                <li><p>Discovering the differential equation or equations that best describe a specified physical situation.</p></li>
+                
+                <li><p>Finding<mdash/>either exactly or approximately<mdash/>the appropriate solution of the equation or equations.</p></li>
+                
+                <li><p>Interpreting the solution in terms of the phenomenon.</p></li>
+                
+            </ul></p></li>
+
+        <li><p>To understand and be able to apply the differential equations that model <term>exponential growth</term> and <term>logistic growth</term>.</p></li>
+
+        <li><p>To understand that some phenomenon are best modeled by higher order differential equations or systems of differential equations.</p></li>
+        
+      </ul>
+    </objectives>
+    <introduction>
+        <p>
+            Earlier in this chapter, we saw how a first-order differential equation could be used as a
+mathematical model in the study of population growth, radioactive decay,
+continuous compound interest, cooling of bodies, mixtures, chemical reactions,
+fluid draining from a tank, velocity of a falling body, and current in a series circuit.
+Using the methods of this chapter, we are now able to solve some of the linear DEs that commonly appear in applications.
+        </p>
+    </introduction>
+    <subsection xml:id="subsec-linear-eq">
+        <title>Modeling with Linear Equations</title>
+        <subsubsection xml:id="subsubsec-pop-growth">
+            <title>Population Growth</title>
+            <introduction>
+                <p>
+                    In nature, quantities often grow (or decay) over short time spans 
+                    at a rate proportional to their current size. This can apply to populations. 
+                </p>
+                <p>
+                    Let <m>P(t)</m> be our population at time <m>t</m>. We can translate the mathematical 
+                    statement of our situation in the previous paragraph as an initial-value problem:
+                    <md>
+                        \frac{dP}{dt} = kP, \quad P(0) = P_0
+                    </md>
+                    where <m>k</m> is a <term>constant of proportionality</term>. When <m>k &gt; 0</m>, 
+                    we call <m>k</m> the <term>relative growth rate</term>. When <m>k &lt; 0</m>, we call 
+                    <m>k</m> the <term>relative decay rate</term>. Since we're examining population growth here, 
+                    we'll assume <m>k &gt; 0</m>.
+                </p>
+                <p>
+                    The above differential equation is both linear and separable. If 
+                    we treat it as linear, we get
+                    <md>
+                        \begin{gathered*}
+                            \frac{dP}{dt}-kP = 0 
+                        \end{gathered*}
+                    </md>
+                    
+                </p>
+
+            </introduction>
+            <example>
+                <p>Use the fact that the world population was 2560 million in 1950 and 3040 million
+in 1960 to model the population of the world in the second half of the 20th century. (Assume
+that the growth rate is proportional to the population size.) What is the relative growth
+rate? Use the model to estimate the world population in 1993 and to predict the population
+in the year 2020.</p>
+            </example>
+        </subsubsection>
+    </subsection>
+</section>
