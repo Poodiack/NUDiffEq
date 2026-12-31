@@ -301,19 +301,36 @@ eBookConfig.runestone_version = '8.4.8';
 </div>
 <div class="para logical" id="subsubsec-pop-growth-2-3">
 <div class="para">The above differential equation is both linear and separable. If we treat it as linear, we get</div>
-<div class="displaymath process-math" id="subsubsec-pop-growth-2-3-1">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-lin-homogeneous-sol.html" id="subsubsec-pop-growth-2-3-1">
 \begin{equation*}
-\begin{gathered*}
 \frac{dP}{dt}-kP = 0 
-\end{gathered*}
 \end{equation*}
 </div>
+<div class="para">By <a href="sec-linear-eq.html#eq-lin-homogeneous-sol" class="xref" data-knowl="./knowl/xref/eq-lin-homogeneous-sol.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 1.5.3">(1.5.3)</a>, the solution to this equation (with <span class="process-math">\(t\)</span> in place of <span class="process-math">\(x\)</span> and <span class="process-math">\(P\)</span> in place of <span class="process-math">\(y\)</span>) is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-lin-homogeneous-sol.html" id="subsubsec-pop-growth-2-3-7">
+\begin{equation*}
+P = e^{-\int{-k}\,dt} = e^{kt+C} = Ae^{kt}.
+\end{equation*}
+</div>
+<div class="para">When <span class="process-math">\(t=0\text{,}\)</span> <span class="process-math">\(P=P_0\text{.}\)</span> This quickly leads to the solution that <span class="process-math">\(P(t) = P_0 e^{kt}\text{.}\)</span> This is called <dfn class="terminology">exponential growth</dfn>. (In the case where <span class="process-math">\(k &lt; 0\text{,}\)</span> we call this <dfn class="terminology">exponential decay</dfn>.)</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-pop-growth-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section>
 <article class="example example-like" id="subsubsec-pop-growth-3"><h4 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.6.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
-<div class="para" id="subsubsec-pop-growth-3-1">Use the fact that the world population was 2560 million in 1950 and 3040 million in 1960 to model the population of the world in the second half of the 20th century. (Assume that the growth rate is proportional to the population size.) What is the relative growth rate? Use the model to estimate the world population in 1993 and to predict the population in the year 2020.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-pop-growth-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsubsec-pop-growth-3-1-1">Use the fact that the world population was 2560 million in 1950 and 3040 million in 1960 to model the population of the world in the second half of the 20th century. (Assume that the growth rate is proportional to the population size.) What is the relative growth rate? Use the model to estimate the world population in 1993 and to predict the population in the year 2020.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-pop-growth-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsubsec-pop-growth-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para" id="subsubsec-pop-growth-3-2-1">We let <span class="process-math">\(t\)</span> represent the number of years since 1950, and <span class="process-math">\(P(t)\)</span> represent the population in millions <span class="process-math">\(t\)</span> years since 1950.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-pop-growth-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsubsec-pop-growth-3-2-2">Since we’re told the growth rate is proportional to the population size, we are looking at exponential growth: <span class="process-math">\(P(t) = P_0 e^{kt}\text{.}\)</span> The population in 1950 was 2560 million; thus, <span class="process-math">\(P_0 = 2560\)</span> and <span class="process-math">\(P(t) = 2560 e^{kt}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-pop-growth-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsubsec-pop-growth-3-2-3">We need to fill in the value of the growth constant <span class="process-math">\(k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-pop-growth-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.6.1.1"><a tabindex="-1" href="#subsubsec-pop-growth-3-2" title="Copy heading and permalink for Solution 1.6.1.1" aria-label="Copy heading and permalink for Solution 1.6.1.1">🔗</a></div>
+</div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 1.6.1"><a tabindex="-1" href="#subsubsec-pop-growth-3" title="Copy heading and permalink for Example 1.6.1" aria-label="Copy heading and permalink for Example 1.6.1">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.6.1.1: Population Growth"><a tabindex="-1" href="#subsubsec-pop-growth" title="Copy heading and permalink for Subsubsection 1.6.1.1: Population Growth" aria-label="Copy heading and permalink for Subsubsection 1.6.1.1: Population Growth">🔗</a></div>
