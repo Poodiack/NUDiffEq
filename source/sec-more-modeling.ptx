@@ -54,20 +54,44 @@ Using the methods of this chapter, we are now able to solve some of the linear D
                     The above differential equation is both linear and separable. If 
                     we treat it as linear, we get
                     <md>
-                        \begin{gathered*}
                             \frac{dP}{dt}-kP = 0 
-                        \end{gathered*}
                     </md>
-                    
+                    By <xref ref="eq-lin-homogeneous-sol" />, the solution to 
+                    this equation (with <m>t</m> in place of <m>x</m> and 
+                    <m>P</m> in place of <m>y</m>) is 
+                    <md>
+                        P = e^{-\int{-k}\,dt} = e^{kt+C} = Ae^{kt}.
+                    </md>
+                    When <m>t=0</m>, <m>P=P_0</m>. This quickly leads to the 
+                    solution that <m>P(t) = P_0 e^{kt}</m>. This is called 
+                    <term>exponential growth</term>. (In the case where <m>k &lt; 0</m>, 
+                    we call this <term>exponential decay</term>.)
                 </p>
 
             </introduction>
             <example>
+                <statement>
                 <p>Use the fact that the world population was 2560 million in 1950 and 3040 million
 in 1960 to model the population of the world in the second half of the 20th century. (Assume
 that the growth rate is proportional to the population size.) What is the relative growth
 rate? Use the model to estimate the world population in 1993 and to predict the population
 in the year 2020.</p>
+                </statement>
+                <solution>
+                    <p>
+                        We let <m>t</m> represent the number of years since 1950, and <m>P(t)</m> 
+                        represent the population in millions <m>t</m> years since 1950.
+                    </p>
+                    <p>
+                        Since we're told the growth rate is proportional to the population 
+                        size, we are looking at exponential growth: <m>P(t) = P_0 e^{kt}</m>. 
+                        The population in 1950 was 2560 million; thus, <m>P_0 = 2560</m> and 
+                        <m>P(t) = 2560 e^{kt}</m>.
+                    </p>
+                    <p>
+                        We need to fill in the value of the growth constant <m>k</m>. 
+                    </p>
+                </solution>
             </example>
         </subsubsection>
     </subsection>
